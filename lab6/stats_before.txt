@@ -1,0 +1,128 @@
+
+NOTICE: Existing SQLite export found: /home/s.senkov/lab6/profile_before.sqlite
+        It is assumed file was previously exported from: /home/s.senkov/lab6/profile_before.nsys-rep
+        Consider using --force-export=true if needed.
+
+Processing [/home/s.senkov/lab6/profile_before.sqlite] with [/opt/nvidia/hpc_sdk/Linux_x86_64/23.11/profilers/Nsight_Systems/host-linux-x64/reports/nvtx_sum.py]... 
+SKIPPED: /home/s.senkov/lab6/profile_before.sqlite does not contain NV Tools Extension (NVTX) data.
+
+Processing [/home/s.senkov/lab6/profile_before.sqlite] with [/opt/nvidia/hpc_sdk/Linux_x86_64/23.11/profilers/Nsight_Systems/host-linux-x64/reports/osrt_sum.py]... 
+
+ ** OS Runtime Summary (osrt_sum):
+
+ Time (%)  Total Time (ns)  Num Calls   Avg (ns)   Med (ns)   Min (ns)  Max (ns)   StdDev (ns)           Name         
+ --------  ---------------  ---------  ----------  ---------  --------  ---------  -----------  ----------------------
+     51.4        317299930         18  17627773.9  4355554.5      3449  100132152   27333923.6  poll                  
+     39.1        240963519       1158    208085.9    14660.0       364  102810101    3317097.1  ioctl                 
+      5.0         30602420         89    343847.4     5576.0      2699   29924070    3171132.7  open64                
+      3.0         18208193         98    185797.9     2828.0      1407   17735536    1791074.4  fopen                 
+      0.5          3263306        416      7844.5     6100.0      5036     571385      27746.2  writev                
+      0.5          3065735         47     65228.4     6516.0      4151    2318520     336402.1  mmap64                
+      0.2          1334559         13    102658.4   118307.0     19036     148274      45130.1  sem_timedwait         
+      0.1           603270          1    603270.0   603270.0    603270     603270          0.0  fopen64               
+      0.1           500144         92      5436.3      864.5       602     398900      41480.5  fclose                
+      0.0           258319          1    258319.0   258319.0    258319     258319          0.0  pthread_cond_wait     
+      0.0           163141         18      9063.4     5979.5       438      48630      11393.4  mmap                  
+      0.0           125321          2     62660.5    62660.5     37636      87685      35390.0  pthread_create        
+      0.0            71584         18      3976.9     4398.0      1437       6130       1712.3  read                  
+      0.0            58404         50      1168.1       51.0        49      55769       7879.3  fgets                 
+      0.0            47437         16      2964.8     3009.5       992       5740       1193.0  write                 
+      0.0            46650        107       436.0      349.0       199       2430        264.3  fcntl                 
+      0.0            38444         14      2746.0      641.0        46      13760       4076.6  fwrite                
+      0.0            38113          6      6352.2     6655.5      2021       9545       2926.6  open                  
+      0.0            23057          2     11528.5    11528.5     10714      12343       1151.9  socket                
+      0.0            19574          3      6524.7     6595.0      2931      10048       3559.0  pipe2                 
+      0.0            19114          3      6371.3     4117.0      3778      11219       4201.6  munmap                
+      0.0            14574          1     14574.0    14574.0     14574      14574          0.0  connect               
+      0.0            13417          2      6708.5     6708.5      4271       9146       3447.1  pthread_cond_broadcast
+      0.0             4037          1      4037.0     4037.0      4037       4037          0.0  bind                  
+      0.0             3925         11       356.8      292.0       218        974        210.4  dup                   
+      0.0             2158          1      2158.0     2158.0      2158       2158          0.0  listen                
+
+Processing [/home/s.senkov/lab6/profile_before.sqlite] with [/opt/nvidia/hpc_sdk/Linux_x86_64/23.11/profilers/Nsight_Systems/host-linux-x64/reports/cuda_api_sum.py]... 
+
+ ** CUDA API Summary (cuda_api_sum):
+
+ Time (%)  Total Time (ns)  Num Calls  Avg (ns)   Med (ns)   Min (ns)  Max (ns)  StdDev (ns)          Name        
+ --------  ---------------  ---------  ---------  ---------  --------  --------  -----------  --------------------
+     33.0          3571097        802     4452.7     4557.0      1447     64314       3563.8  cuStreamSynchronize 
+     17.6          1900201        101    18813.9    12838.0     11666    580219      56482.4  cuMemcpyDtoHAsync_v2
+     15.2          1639218        400     4098.0     3864.5      2962     21033       1420.6  cuLaunchKernel      
+     11.3          1219506          1  1219506.0  1219506.0   1219506   1219506          0.0  cuMemAllocHost_v2   
+      9.7          1043873          2   521936.5   521936.5    515212    528661       9509.9  cuMemcpyHtoDAsync_v2
+      9.0           971243          5   194248.6   247361.0      5999    424527     182624.1  cuMemAlloc_v2       
+      2.7           291388        100     2913.9     2584.5      2359     20029       1829.9  cuMemsetD32Async    
+      1.6           168684          1   168684.0   168684.0    168684    168684          0.0  cuModuleLoadDataEx  
+      0.1             6963          2     3481.5     3481.5       277      6686       4531.8  cuMemFree_v2        
+      0.0             3101          3     1033.7     1321.0       231      1549        704.4  cuCtxSetCurrent     
+
+Processing [/home/s.senkov/lab6/profile_before.sqlite] with [/opt/nvidia/hpc_sdk/Linux_x86_64/23.11/profilers/Nsight_Systems/host-linux-x64/reports/cuda_gpu_kern_sum.py]... 
+
+ ** CUDA GPU Kernel Summary (cuda_gpu_kern_sum):
+
+ Time (%)  Total Time (ns)  Instances  Avg (ns)  Med (ns)  Min (ns)  Max (ns)  StdDev (ns)              Name            
+ --------  ---------------  ---------  --------  --------  --------  --------  -----------  ----------------------------
+     32.2           535867        100    5358.7    5344.0      5216      6432        122.4  _8heat_cpp_main_94_gpu      
+     26.8           444665        100    4446.7    4416.0      4383      5856        173.3  _8heat_cpp_main_107_gpu     
+     26.7           443387        100    4433.9    4416.0      4319      5152         83.2  _8heat_cpp_main_116_gpu     
+     14.3           237918        100    2379.2    2368.0      2336      2848         64.2  _8heat_cpp_main_107_gpu__red
+
+Processing [/home/s.senkov/lab6/profile_before.sqlite] with [/opt/nvidia/hpc_sdk/Linux_x86_64/23.11/profilers/Nsight_Systems/host-linux-x64/reports/cuda_gpu_mem_time_sum.py]... 
+
+ ** CUDA GPU MemOps Summary (by Time) (cuda_gpu_mem_time_sum):
+
+ Time (%)  Total Time (ns)  Count  Avg (ns)  Med (ns)  Min (ns)  Max (ns)  StdDev (ns)           Operation          
+ --------  ---------------  -----  --------  --------  --------  --------  -----------  ----------------------------
+     61.9           698716      2  349358.0  349358.0    341150    357566      11607.9  [CUDA memcpy Host-to-Device]
+     29.0           326880    101    3236.4    1536.0      1535    162719      16030.4  [CUDA memcpy Device-to-Host]
+      9.1           103035    100    1030.4    1024.0       992      1088         16.4  [CUDA memset]               
+
+Processing [/home/s.senkov/lab6/profile_before.sqlite] with [/opt/nvidia/hpc_sdk/Linux_x86_64/23.11/profilers/Nsight_Systems/host-linux-x64/reports/cuda_gpu_mem_size_sum.py]... 
+
+ ** CUDA GPU MemOps Summary (by Size) (cuda_gpu_mem_size_sum):
+
+ Total (MB)  Count  Avg (MB)  Med (MB)  Min (MB)  Max (MB)  StdDev (MB)           Operation          
+ ----------  -----  --------  --------  --------  --------  -----------  ----------------------------
+      4.194      2     2.097     2.097     2.097     2.097        0.000  [CUDA memcpy Host-to-Device]
+      2.098    101     0.021     0.000     0.000     2.097        0.209  [CUDA memcpy Device-to-Host]
+      0.001    100     0.000     0.000     0.000     0.000        0.000  [CUDA memset]               
+
+Processing [/home/s.senkov/lab6/profile_before.sqlite] with [/opt/nvidia/hpc_sdk/Linux_x86_64/23.11/profilers/Nsight_Systems/host-linux-x64/reports/openmp_sum.py]... 
+SKIPPED: /home/s.senkov/lab6/profile_before.sqlite does not contain OpenMP event data.
+
+Processing [/home/s.senkov/lab6/profile_before.sqlite] with [/opt/nvidia/hpc_sdk/Linux_x86_64/23.11/profilers/Nsight_Systems/host-linux-x64/reports/opengl_khr_range_sum.py]... 
+SKIPPED: /home/s.senkov/lab6/profile_before.sqlite does not contain KHR Extension (KHR_DEBUG) data.
+
+Processing [/home/s.senkov/lab6/profile_before.sqlite] with [/opt/nvidia/hpc_sdk/Linux_x86_64/23.11/profilers/Nsight_Systems/host-linux-x64/reports/opengl_khr_gpu_range_sum.py]... 
+SKIPPED: /home/s.senkov/lab6/profile_before.sqlite does not contain GPU KHR Extension (KHR_DEBUG) data.
+
+Processing [/home/s.senkov/lab6/profile_before.sqlite] with [/opt/nvidia/hpc_sdk/Linux_x86_64/23.11/profilers/Nsight_Systems/host-linux-x64/reports/vulkan_marker_sum.py]... 
+SKIPPED: /home/s.senkov/lab6/profile_before.sqlite does not contain Vulkan Debug Extension (Vulkan Debug Util) data.
+
+Processing [/home/s.senkov/lab6/profile_before.sqlite] with [/opt/nvidia/hpc_sdk/Linux_x86_64/23.11/profilers/Nsight_Systems/host-linux-x64/reports/vulkan_gpu_marker_sum.py]... 
+SKIPPED: /home/s.senkov/lab6/profile_before.sqlite does not contain GPU Vulkan Debug Extension (GPU Vulkan Debug markers) data.
+
+Processing [/home/s.senkov/lab6/profile_before.sqlite] with [/opt/nvidia/hpc_sdk/Linux_x86_64/23.11/profilers/Nsight_Systems/host-linux-x64/reports/dx11_pix_sum.py]... 
+SKIPPED: /home/s.senkov/lab6/profile_before.sqlite does not contain DX11 CPU debug markers.
+
+Processing [/home/s.senkov/lab6/profile_before.sqlite] with [/opt/nvidia/hpc_sdk/Linux_x86_64/23.11/profilers/Nsight_Systems/host-linux-x64/reports/dx12_gpu_marker_sum.py]... 
+SKIPPED: /home/s.senkov/lab6/profile_before.sqlite does not contain DX12 GPU debug markers.
+
+Processing [/home/s.senkov/lab6/profile_before.sqlite] with [/opt/nvidia/hpc_sdk/Linux_x86_64/23.11/profilers/Nsight_Systems/host-linux-x64/reports/dx12_pix_sum.py]... 
+SKIPPED: /home/s.senkov/lab6/profile_before.sqlite does not contain DX12 CPU debug markers.
+
+Processing [/home/s.senkov/lab6/profile_before.sqlite] with [/opt/nvidia/hpc_sdk/Linux_x86_64/23.11/profilers/Nsight_Systems/host-linux-x64/reports/wddm_queue_sum.py]... 
+SKIPPED: /home/s.senkov/lab6/profile_before.sqlite does not contain WDDM context data.
+
+Processing [/home/s.senkov/lab6/profile_before.sqlite] with [/opt/nvidia/hpc_sdk/Linux_x86_64/23.11/profilers/Nsight_Systems/host-linux-x64/reports/um_sum.py]... 
+SKIPPED: /home/s.senkov/lab6/profile_before.sqlite does not contain CUDA Unified Memory CPU page faults data.
+
+Processing [/home/s.senkov/lab6/profile_before.sqlite] with [/opt/nvidia/hpc_sdk/Linux_x86_64/23.11/profilers/Nsight_Systems/host-linux-x64/reports/um_total_sum.py]... 
+SKIPPED: /home/s.senkov/lab6/profile_before.sqlite does not contain CUDA Unified Memory CPU page faults data.
+
+Processing [/home/s.senkov/lab6/profile_before.sqlite] with [/opt/nvidia/hpc_sdk/Linux_x86_64/23.11/profilers/Nsight_Systems/host-linux-x64/reports/um_cpu_page_faults_sum.py]... 
+SKIPPED: /home/s.senkov/lab6/profile_before.sqlite does not contain CUDA Unified Memory CPU page faults data.
+
+Processing [/home/s.senkov/lab6/profile_before.sqlite] with [/opt/nvidia/hpc_sdk/Linux_x86_64/23.11/profilers/Nsight_Systems/host-linux-x64/reports/openacc_sum.py]... 
+SKIPPED: /home/s.senkov/lab6/profile_before.sqlite does not contain OpenACC event data.
+

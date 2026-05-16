@@ -1,0 +1,125 @@
+Generating SQLite file /home/s.senkov/lab6/profile_after.sqlite from /home/s.senkov/lab6/profile_after.nsys-rep
+Processing 3678 events: [1%                                                    ]Processing 3678 events: [2%                                                    ]Processing 3678 events: [3%                                                    ]Processing 3678 events: [4%                                                    ]Processing 3678 events: [5%                                                    ]Processing 3678 events: [=6%                                                   ]Processing 3678 events: [=7%                                                   ]Processing 3678 events: [==8%                                                  ]Processing 3678 events: [==9%                                                  ]Processing 3678 events: [==10%                                                 ]Processing 3678 events: [==11%                                                 ]Processing 3678 events: [===12%                                                ]Processing 3678 events: [====13%                                               ]Processing 3678 events: [====14%                                               ]Processing 3678 events: [=====15%                                              ]Processing 3678 events: [=====16%                                              ]Processing 3678 events: [======17%                                             ]Processing 3678 events: [======18%                                             ]Processing 3678 events: [=======19%                                            ]Processing 3678 events: [=======20%                                            ]Processing 3678 events: [========21%                                           ]Processing 3678 events: [========22%                                           ]Processing 3678 events: [=========23%                                          ]Processing 3678 events: [=========24%                                          ]Processing 3678 events: [==========25%                                         ]Processing 3678 events: [===========26%                                        ]Processing 3678 events: [===========27%                                        ]Processing 3678 events: [============28%                                       ]Processing 3678 events: [============29%                                       ]Processing 3678 events: [=============30%                                      ]Processing 3678 events: [=============31%                                      ]Processing 3678 events: [==============32%                                     ]Processing 3678 events: [==============33%                                     ]Processing 3678 events: [===============34%                                    ]Processing 3678 events: [===============35%                                    ]Processing 3678 events: [================36%                                   ]Processing 3678 events: [================37%                                   ]Processing 3678 events: [=================38%                                  ]Processing 3678 events: [==================39%                                 ]Processing 3678 events: [==================40%                                 ]Processing 3678 events: [===================41%                                ]Processing 3678 events: [===================42%                                ]Processing 3678 events: [====================43%                               ]Processing 3678 events: [====================44%                               ]Processing 3678 events: [=====================45%                              ]Processing 3678 events: [=====================46%                              ]Processing 3678 events: [======================47%                             ]Processing 3678 events: [======================48%                             ]Processing 3678 events: [=======================49%                            ]Processing 3678 events: [========================50%                           ]Processing 3678 events: [========================51%                           ]Processing 3678 events: [=========================52%                          ]Processing 3678 events: [=========================53%                          ]Processing 3678 events: [==========================54%                         ]Processing 3678 events: [==========================55%                         ]Processing 3678 events: [===========================56%                        ]Processing 3678 events: [===========================57%                        ]Processing 3678 events: [============================58%                       ]Processing 3678 events: [============================59%                       ]Processing 3678 events: [=============================60%                      ]Processing 3678 events: [=============================61%                      ]Processing 3678 events: [==============================62%                     ]Processing 3678 events: [===============================63%                    ]Processing 3678 events: [===============================64%                    ]Processing 3678 events: [================================65%                   ]Processing 3678 events: [================================66%                   ]Processing 3678 events: [=================================67%                  ]Processing 3678 events: [=================================68%                  ]Processing 3678 events: [==================================69%                 ]Processing 3678 events: [==================================70%                 ]Processing 3678 events: [===================================71%                ]Processing 3678 events: [===================================72%                ]Processing 3678 events: [====================================73%               ]Processing 3678 events: [====================================74%               ]Processing 3678 events: [=====================================75%              ]Processing 3678 events: [======================================76%             ]Processing 3678 events: [======================================77%             ]Processing 3678 events: [=======================================78%            ]Processing 3678 events: [=======================================79%            ]Processing 3678 events: [========================================80%           ]Processing 3678 events: [========================================81%           ]Processing 3678 events: [=========================================82%          ]Processing 3678 events: [=========================================83%          ]Processing 3678 events: [==========================================84%         ]Processing 3678 events: [==========================================85%         ]Processing 3678 events: [===========================================86%        ]Processing 3678 events: [===========================================87%        ]Processing 3678 events: [============================================88%       ]Processing 3678 events: [=============================================89%      ]Processing 3678 events: [=============================================90%      ]Processing 3678 events: [==============================================91%     ]Processing 3678 events: [==============================================92%     ]Processing 3678 events: [===============================================93%    ]Processing 3678 events: [===============================================94%    ]Processing 3678 events: [================================================95%   ]Processing 3678 events: [================================================96%   ]Processing 3678 events: [=================================================97%  ]Processing 3678 events: [=================================================98%  ]Processing 3678 events: [==================================================99% ]Processing 3678 events: [==================================================100%]
+Processing [/home/s.senkov/lab6/profile_after.sqlite] with [/opt/nvidia/hpc_sdk/Linux_x86_64/23.11/profilers/Nsight_Systems/host-linux-x64/reports/nvtx_sum.py]... 
+SKIPPED: /home/s.senkov/lab6/profile_after.sqlite does not contain NV Tools Extension (NVTX) data.
+
+Processing [/home/s.senkov/lab6/profile_after.sqlite] with [/opt/nvidia/hpc_sdk/Linux_x86_64/23.11/profilers/Nsight_Systems/host-linux-x64/reports/osrt_sum.py]... 
+
+ ** OS Runtime Summary (osrt_sum):
+
+ Time (%)  Total Time (ns)  Num Calls   Avg (ns)   Med (ns)   Min (ns)  Max (ns)   StdDev (ns)           Name         
+ --------  ---------------  ---------  ----------  ---------  --------  ---------  -----------  ----------------------
+     51.2        315606513         18  17533695.2  4337851.5      3705  100141676   27524882.3  poll                  
+     35.7        219669921       1158    189697.7    12229.0       366   94652227    3108897.8  ioctl                 
+      7.9         48418610         89    544029.3     5436.0      2670   47811096    5067235.9  open64                
+      3.6         22252060         98    227061.8     2950.0      1531   21772896    2198902.6  fopen                 
+      0.6          3678109        416      8841.6     6172.0      5112     982210      47860.5  writev                
+      0.5          3274261         47     69665.1     6672.0      4257    2513866     364785.5  mmap64                
+      0.2          1272483         13     97883.3   118215.0     17899     167925      47107.9  sem_timedwait         
+      0.1           544437         92      5917.8      895.0       577     437321      45483.9  fclose                
+      0.1           427108          1    427108.0   427108.0    427108     427108          0.0  fopen64               
+      0.0           222083          1    222083.0   222083.0    222083     222083          0.0  pthread_cond_wait     
+      0.0           165428         18      9190.4     6913.0       421      49364      11503.0  mmap                  
+      0.0           133225          2     66612.5    66612.5     41256      91969      35859.5  pthread_create        
+      0.0            71817         18      3989.8     4245.5      1214       6352       1427.5  read                  
+      0.0            58950         50      1179.0       57.0        55      55829       7886.4  fgets                 
+      0.0            48910         16      3056.9     2860.5      1092       6071       1418.0  write                 
+      0.0            47895        107       447.6      359.0       194       1913        263.1  fcntl                 
+      0.0            39720         14      2837.1      842.5        59       9834       3757.3  fwrite                
+      0.0            38481          6      6413.5     6505.0      2228      10000       2544.4  open                  
+      0.0            33355          3     11118.3    14096.0      3077      16182       7041.7  munmap                
+      0.0            27143          3      9047.7     9005.0      4004      14134       5065.1  pipe2                 
+      0.0            22374          2     11187.0    11187.0     10849      11525        478.0  socket                
+      0.0            13498          1     13498.0    13498.0     13498      13498          0.0  connect               
+      0.0            13216          2      6608.0     6608.0      4563       8653       2892.1  pthread_cond_broadcast
+      0.0             4420         11       401.8      315.0       211       1556        386.0  dup                   
+      0.0             4316          1      4316.0     4316.0      4316       4316          0.0  bind                  
+      0.0             1751          1      1751.0     1751.0      1751       1751          0.0  listen                
+
+Processing [/home/s.senkov/lab6/profile_after.sqlite] with [/opt/nvidia/hpc_sdk/Linux_x86_64/23.11/profilers/Nsight_Systems/host-linux-x64/reports/cuda_api_sum.py]... 
+
+ ** CUDA API Summary (cuda_api_sum):
+
+ Time (%)  Total Time (ns)  Num Calls  Avg (ns)   Med (ns)   Min (ns)  Max (ns)  StdDev (ns)          Name        
+ --------  ---------------  ---------  ---------  ---------  --------  --------  -----------  --------------------
+     28.2          2000640        406     4927.7     4354.0      1411     63616       4240.5  cuStreamSynchronize 
+     18.9          1341689          1  1341689.0  1341689.0   1341689   1341689          0.0  cuMemAllocHost_v2   
+     14.8          1053508          2   526754.0   526754.0    519988    533520       9568.6  cuMemcpyHtoDAsync_v2
+     13.5           956945          5   191389.0   260738.0      4357    410442     178298.3  cuMemAlloc_v2       
+     13.2           939540        202     4651.2     4451.0      3129     22042       1606.7  cuLaunchKernel      
+      8.7           618474          2   309237.0   309237.0     37916    580558     383705.8  cuMemcpyDtoHAsync_v2
+      2.5           175334          1   175334.0   175334.0    175334    175334          0.0  cuModuleLoadDataEx  
+      0.1             7029          2     3514.5     3514.5       233      6796       4640.7  cuMemFree_v2        
+      0.1             6878          1     6878.0     6878.0      6878      6878          0.0  cuMemsetD32Async    
+      0.0             3026          3     1008.7     1259.0       219      1548        699.0  cuCtxSetCurrent     
+
+Processing [/home/s.senkov/lab6/profile_after.sqlite] with [/opt/nvidia/hpc_sdk/Linux_x86_64/23.11/profilers/Nsight_Systems/host-linux-x64/reports/cuda_gpu_kern_sum.py]... 
+
+ ** CUDA GPU Kernel Summary (cuda_gpu_kern_sum):
+
+ Time (%)  Total Time (ns)  Instances  Avg (ns)  Med (ns)  Min (ns)  Max (ns)  StdDev (ns)              Name            
+ --------  ---------------  ---------  --------  --------  --------  --------  -----------  ----------------------------
+     54.0           536346        100    5363.5    5344.0      5216      6176        103.8  _8heat_cpp_main_94_gpu      
+     45.1           447926        100    4479.3    4480.0      4352      5024         87.6  _8heat_cpp_main_116_gpu     
+      0.6             5696          1    5696.0    5696.0      5696      5696          0.0  _8heat_cpp_main_107_gpu     
+      0.3             2785          1    2785.0    2785.0      2785      2785          0.0  _8heat_cpp_main_107_gpu__red
+
+Processing [/home/s.senkov/lab6/profile_after.sqlite] with [/opt/nvidia/hpc_sdk/Linux_x86_64/23.11/profilers/Nsight_Systems/host-linux-x64/reports/cuda_gpu_mem_time_sum.py]... 
+
+ ** CUDA GPU MemOps Summary (by Time) (cuda_gpu_mem_time_sum):
+
+ Time (%)  Total Time (ns)  Count  Avg (ns)  Med (ns)  Min (ns)  Max (ns)  StdDev (ns)           Operation          
+ --------  ---------------  -----  --------  --------  --------  --------  -----------  ----------------------------
+     79.4           673532      2  336766.0  336766.0    330174    343358       9322.5  [CUDA memcpy Host-to-Device]
+     20.4           173407      2   86703.5   86703.5      2432    170975     119177.9  [CUDA memcpy Device-to-Host]
+      0.1             1024      1    1024.0    1024.0      1024      1024          0.0  [CUDA memset]               
+
+Processing [/home/s.senkov/lab6/profile_after.sqlite] with [/opt/nvidia/hpc_sdk/Linux_x86_64/23.11/profilers/Nsight_Systems/host-linux-x64/reports/cuda_gpu_mem_size_sum.py]... 
+
+ ** CUDA GPU MemOps Summary (by Size) (cuda_gpu_mem_size_sum):
+
+ Total (MB)  Count  Avg (MB)  Med (MB)  Min (MB)  Max (MB)  StdDev (MB)           Operation          
+ ----------  -----  --------  --------  --------  --------  -----------  ----------------------------
+      4.194      2     2.097     2.097     2.097     2.097        0.000  [CUDA memcpy Host-to-Device]
+      2.097      2     1.049     1.049     0.000     2.097        1.483  [CUDA memcpy Device-to-Host]
+      0.000      1     0.000     0.000     0.000     0.000        0.000  [CUDA memset]               
+
+Processing [/home/s.senkov/lab6/profile_after.sqlite] with [/opt/nvidia/hpc_sdk/Linux_x86_64/23.11/profilers/Nsight_Systems/host-linux-x64/reports/openmp_sum.py]... 
+SKIPPED: /home/s.senkov/lab6/profile_after.sqlite does not contain OpenMP event data.
+
+Processing [/home/s.senkov/lab6/profile_after.sqlite] with [/opt/nvidia/hpc_sdk/Linux_x86_64/23.11/profilers/Nsight_Systems/host-linux-x64/reports/opengl_khr_range_sum.py]... 
+SKIPPED: /home/s.senkov/lab6/profile_after.sqlite does not contain KHR Extension (KHR_DEBUG) data.
+
+Processing [/home/s.senkov/lab6/profile_after.sqlite] with [/opt/nvidia/hpc_sdk/Linux_x86_64/23.11/profilers/Nsight_Systems/host-linux-x64/reports/opengl_khr_gpu_range_sum.py]... 
+SKIPPED: /home/s.senkov/lab6/profile_after.sqlite does not contain GPU KHR Extension (KHR_DEBUG) data.
+
+Processing [/home/s.senkov/lab6/profile_after.sqlite] with [/opt/nvidia/hpc_sdk/Linux_x86_64/23.11/profilers/Nsight_Systems/host-linux-x64/reports/vulkan_marker_sum.py]... 
+SKIPPED: /home/s.senkov/lab6/profile_after.sqlite does not contain Vulkan Debug Extension (Vulkan Debug Util) data.
+
+Processing [/home/s.senkov/lab6/profile_after.sqlite] with [/opt/nvidia/hpc_sdk/Linux_x86_64/23.11/profilers/Nsight_Systems/host-linux-x64/reports/vulkan_gpu_marker_sum.py]... 
+SKIPPED: /home/s.senkov/lab6/profile_after.sqlite does not contain GPU Vulkan Debug Extension (GPU Vulkan Debug markers) data.
+
+Processing [/home/s.senkov/lab6/profile_after.sqlite] with [/opt/nvidia/hpc_sdk/Linux_x86_64/23.11/profilers/Nsight_Systems/host-linux-x64/reports/dx11_pix_sum.py]... 
+SKIPPED: /home/s.senkov/lab6/profile_after.sqlite does not contain DX11 CPU debug markers.
+
+Processing [/home/s.senkov/lab6/profile_after.sqlite] with [/opt/nvidia/hpc_sdk/Linux_x86_64/23.11/profilers/Nsight_Systems/host-linux-x64/reports/dx12_gpu_marker_sum.py]... 
+SKIPPED: /home/s.senkov/lab6/profile_after.sqlite does not contain DX12 GPU debug markers.
+
+Processing [/home/s.senkov/lab6/profile_after.sqlite] with [/opt/nvidia/hpc_sdk/Linux_x86_64/23.11/profilers/Nsight_Systems/host-linux-x64/reports/dx12_pix_sum.py]... 
+SKIPPED: /home/s.senkov/lab6/profile_after.sqlite does not contain DX12 CPU debug markers.
+
+Processing [/home/s.senkov/lab6/profile_after.sqlite] with [/opt/nvidia/hpc_sdk/Linux_x86_64/23.11/profilers/Nsight_Systems/host-linux-x64/reports/wddm_queue_sum.py]... 
+SKIPPED: /home/s.senkov/lab6/profile_after.sqlite does not contain WDDM context data.
+
+Processing [/home/s.senkov/lab6/profile_after.sqlite] with [/opt/nvidia/hpc_sdk/Linux_x86_64/23.11/profilers/Nsight_Systems/host-linux-x64/reports/um_sum.py]... 
+SKIPPED: /home/s.senkov/lab6/profile_after.sqlite does not contain CUDA Unified Memory CPU page faults data.
+
+Processing [/home/s.senkov/lab6/profile_after.sqlite] with [/opt/nvidia/hpc_sdk/Linux_x86_64/23.11/profilers/Nsight_Systems/host-linux-x64/reports/um_total_sum.py]... 
+SKIPPED: /home/s.senkov/lab6/profile_after.sqlite does not contain CUDA Unified Memory CPU page faults data.
+
+Processing [/home/s.senkov/lab6/profile_after.sqlite] with [/opt/nvidia/hpc_sdk/Linux_x86_64/23.11/profilers/Nsight_Systems/host-linux-x64/reports/um_cpu_page_faults_sum.py]... 
+SKIPPED: /home/s.senkov/lab6/profile_after.sqlite does not contain CUDA Unified Memory CPU page faults data.
+
+Processing [/home/s.senkov/lab6/profile_after.sqlite] with [/opt/nvidia/hpc_sdk/Linux_x86_64/23.11/profilers/Nsight_Systems/host-linux-x64/reports/openacc_sum.py]... 
+SKIPPED: /home/s.senkov/lab6/profile_after.sqlite does not contain OpenACC event data.
+
